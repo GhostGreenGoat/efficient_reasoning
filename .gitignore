@@ -126,3 +126,9 @@ logs
 log
 outputs
 .history
+
+# Local analysis and result files
+*.whl
+analysis_log.txt
+thinking_analysis_*/
+mock_test*/
